@@ -1,0 +1,45 @@
+# social-ai-automation-app
+
+Automação de redes sociais com IA — do planejamento à publicação, com foco em **inclusão escolar na prática**.
+
+Criado por **Douglas Gonçalves de Paula** — pedagogo UNESP, neuropsicopedagogo e Educador de Apoio Pedagógico (Franca/SP).
+
+## 🎯 O que este projeto faz
+
+1. **Preparação semanal de conteúdo** — 3 Reels + 1 carrossel por semana, com gancho nos primeiros segundos, texto na tela e 1 ideia por peça.
+2. **Legendas com SEO** — palavra-chave na primeira linha, no máximo 5 hashtags de nicho e localização (Franca/SP).
+3. **Identidade visual da inclusão** — paleta fixa: azul-marinho `#0F2A44`, azul `#2E7DD1`, verde `#2FA37A`, amarelo `#E9A426` (com moderação) e roxo `#7B61C9`. Sempre cor + ícone + texto, nunca só cor.
+4. **Nada publica sozinho** — todo conteúdo passa por aprovação humana antes de ir ao ar.
+
+## 🗂️ Estrutura (planejada)
+
+```
+social-ai-automation-app/
+├── README.md
+├── docs/
+│   ├── guia-de-conteudo.md      # formatos, ganchos e CTAs
+│   └── paleta-da-inclusao.md    # cores, contraste e acessibilidade
+├── scripts/
+│   ├── gerar_legenda.py         # legenda + hashtags a partir de tema e palavra-chave
+│   └── planejar_semana.py       # grade semanal: 3 Reels + 1 carrossel
+└── templates/
+    ├── reel.md                  # roteiro de Reel (gancho, desenvolvimento, CTA)
+    └── carrossel.md             # roteiro de carrossel (slide 1 = gancho)
+```
+
+## 🚦 Status
+
+- [x] Repositório criado
+- [ ] README publicado (este arquivo)
+- [ ] `scripts/gerar_legenda.py` — primeira versão
+- [ ] `docs/guia-de-conteudo.md`
+- [ ] Primeiro teste com a grade real da semana
+
+## 🧩 Palavras-chave do projeto
+
+`inclusão escolar`, `educação especial`, `apoio pedagógico`, `autismo na escola`, `TDAH`, `AEE`, `adaptação curricular`, `Franca/SP`
+
+## 🔗 Onde me encontrar
+
+- Instagram: [@prof.douglas_oficial](https://www.instagram.com/prof.douglas_oficial/)
+- LinkedIn: [linkedin.com/in/douglas-goncalves-de-paula-a9211a197](https://linkedin.com/in/douglas-goncalves-de-paula-a9211a197/)
