@@ -17,24 +17,24 @@ Criado por **Douglas Gonçalves de Paula** — pedagogo UNESP, neuropsicopedagog
 social-ai-automation-app/
 ├── README.md
 ├── docs/
-│   ├── guia-de-conteudo.md      # formatos, ganchos e CTAs
-│   └── paleta-da-inclusao.md    # cores, contraste e acessibilidade
+│   ├── guia-de-conteudo.md      # formatos, ganchos, SEO, paleta e táticas dos concorrentes
+│   └── paleta-da-inclusao.md    # cores, pilares e acessibilidade
 ├── scripts/
 │   ├── gerar_legenda.py         # legenda + hashtags a partir de tema e palavra-chave
-│   └── planejar_semana.py       # grade semanal: 3 Reels + 1 carrossel
-└── templates/
-    ├── reel.md                  # roteiro de Reel (gancho, desenvolvimento, CTA)
-    └── carrossel.md             # roteiro de carrossel (slide 1 = gancho)
+│   └── planejar_semana.py       # grade semanal: 3 Reels + 1 carrossel (rotação de temas)
+├── templates/
+│   ├── reel.md                  # roteiro de Reel (gancho, desenvolvimento, CTA)
+│   └── carrossel.md             # roteiro de carrossel (slide 1 = gancho)
+└── tests/
+    └── test_gerar_legenda.py    # testes automatizados do gerador de legenda
 ```
 
 ## 🚦 Status
 
 - [x] Repositório criado
 - [ ] README publicado (este arquivo)
-- [x] `scripts/gerar_legenda.py` — primeira versão
-- [x] `scripts/planejar_semana.py` — grade semanal
-- [x] `docs/guia-de-conteudo.md` — formatos, ganchos, SEO e paleta
-- [x] `docs/guia-de-conteudo.md`
+- [ ] `scripts/gerar_legenda.py` — primeira versão
+- [ ] `docs/guia-de-conteudo.md`
 - [ ] Primeiro teste com a grade real da semana
 
 ## 🧩 Palavras-chave do projeto
