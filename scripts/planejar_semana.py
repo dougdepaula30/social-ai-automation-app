@@ -37,9 +37,12 @@ DIAS = [
 
 
 def planejar(segunda: datetime.date) -> str:
+    # Rotaciona os temas por semana: semanas pares usam os 4 primeiros temas,
+    # semanas ímpares os 4 seguintes, para não repetir a mesma grade toda semana.
+    inicio = (segunda.isocalendar()[1] % 2) * 4
     linhas = [f"# Semana de {segunda.strftime('%d/%m/%Y')} — @prof.douglas_oficial", ""]
     for i, (dia, hora, slot) in enumerate(DIAS):
-        tema, palavra, formato = TEMAS[i % len(TEMAS)]
+        tema, palavra, formato = TEMAS[(inicio + i) % len(TEMAS)]
         data = segunda + datetime.timedelta(days=["Segunda", "Terça", "Quinta", "Sábado"].index(dia))
         linhas.append(f"## {dia} {data.strftime('%d/%m')} às {hora} — {slot}")
         linhas.append(f"- Tema: {tema}")
