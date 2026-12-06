@@ -31,8 +31,10 @@ social-ai-automation-app/
 
 - [x] Repositório criado
 - [ ] README publicado (este arquivo)
-- [ ] `scripts/gerar_legenda.py` — primeira versão
-- [ ] `docs/guia-de-conteudo.md`
+- [x] `scripts/gerar_legenda.py` — primeira versão
+- [x] `scripts/planejar_semana.py` — grade semanal
+- [x] `docs/guia-de-conteudo.md` — formatos, ganchos, SEO e paleta
+- [x] `docs/guia-de-conteudo.md`
 - [ ] Primeiro teste com a grade real da semana
 
 ## 🧩 Palavras-chave do projeto
