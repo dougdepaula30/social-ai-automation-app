@@ -18,15 +18,20 @@ social-ai-automation-app/
 ├── README.md
 ├── docs/
 │   ├── guia-de-conteudo.md      # formatos, ganchos, SEO, paleta e táticas dos concorrentes
-│   └── paleta-da-inclusao.md    # cores, pilares e acessibilidade
+│   ├── paleta-da-inclusao.md    # cores, pilares e acessibilidade
+│   ├── prompts.md               # biblioteca de prompts (persona, ganchos, verificação cognitiva)
+│   ├── narracao.md              # narração Podcast AI Studio (Roteirista, Artista, Narrador)
+│   └── gpt-social-media.md      # especificação do GPT personalizado
 ├── scripts/
 │   ├── gerar_legenda.py         # legenda + hashtags a partir de tema e palavra-chave
-│   └── planejar_semana.py       # grade semanal: 3 Reels + 1 carrossel (rotação de temas)
+│   ├── planejar_semana.py       # grade semanal: 3 Reels + 1 carrossel (rotação de temas)
+│   └── validar_pacote.py        # valida o pacote semanal antes do agendamento
 ├── templates/
 │   ├── reel.md                  # roteiro de Reel (gancho, desenvolvimento, CTA)
 │   └── carrossel.md             # roteiro de carrossel (slide 1 = gancho)
 └── tests/
-    └── test_gerar_legenda.py    # testes automatizados do gerador de legenda
+    ├── test_gerar_legenda.py    # testes automatizados do gerador de legenda
+    └── test_validar_pacote.py   # testes automatizados do validador
 ```
 
 ## 🚦 Status
