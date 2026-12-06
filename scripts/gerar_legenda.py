@@ -62,9 +62,10 @@ def hashtags_para(palavra_chave: str) -> list[str]:
     return vistas[:5]
 
 
-def gerar_legenda(tema: str, palavra_chave: str, formato: str) -> str:
-    gancho = GANCHOS[formato].format(tema=tema.lower())
-    corpo = (
+def gerar_legenda(tema: str, palavra_chave: str, formato: str,
+                  gancho: str | None = None, corpo: str | None = None) -> str:
+    gancho = gancho or GANCHOS[formato].format(tema=tema.lower())
+    corpo = corpo or (
         f"{palavra_chave.capitalize()} na prática: pequenas mudanças no jeito de "
         f"ensinar fazem diferença real para a criança — e para o professor também.\n\n"
         f"Aqui no perfil eu compartilho {tema.lower()} de forma simples, "
@@ -91,9 +92,14 @@ def main() -> None:
                         help="Palavra-chave da primeira linha da legenda.")
     parser.add_argument("--formato", required=True, choices=["reel", "carrossel"],
                         help="Formato do post.")
+    parser.add_argument("--gancho", default=None,
+                        help="Gancho personalizado (substitui o padrão).")
+    parser.add_argument("--corpo", default=None,
+                        help="Corpo personalizado da legenda (substitui o padrão).")
     args = parser.parse_args()
 
-    print(gerar_legenda(args.tema, args.palavra_chave, args.formato))
+    print(gerar_legenda(args.tema, args.palavra_chave, args.formato,
+                        gancho=args.gancho, corpo=args.corpo))
     print()
     print(texto_alternativo(args.tema, args.formato))
 
