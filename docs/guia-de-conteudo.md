@@ -48,6 +48,22 @@ Douglas é **apoio pedagógico para os colegas professores** (público principal
 
 Fundo azul-marinho `#0F2A44`, texto branco. Azul `#2E7DD1` (confiança), verde `#2FA37A` (equilíbrio), amarelo `#E9A426` com moderação (gancho/detalhe), roxo `#7B61C9` (empatia). Sempre cor + ícone + texto, nunca só cor. Sem neon, sem vermelho vivo em excesso.
 
+## Táticas dos concorrentes (análise de 06/12/2026, 12 perfis)
+
+1. **CTA de palavra-chave em todo post:** "Comenta CHECKLIST que eu te envio o checklist de 7 passos no direct". Gera comentário + DM + salvamento ao mesmo tempo.
+2. **Carrossel "salvável":** sempre incluir um slide-mapa em 1 página, feito para salvar e consultar depois.
+3. **Série fixa "Sinal da Semana":** 1 Reel por semana, sempre com o mesmo selo amarelo #E9A426 no canto superior direito.
+4. **Gancho de legislação, 1 Reel por mês:** "o que mudou na lei e o que muda na sua sala". Confirmar o conteúdo exato das normas antes de escrever.
+5. **História pessoal, 1 conteúdo por mês:** a trajetória do Douglas (apoio escolar → Pedagogia UNESP → neuropsicopedagogia → plataforma validada).
+
+## Visual — o que a análise mostrou
+
+- A paleta da inclusão já é mais consistente que 10 dos 12 concorrentes e a única com regra de acessibilidade documentada.
+- **Símbolos fixos por pilar:** 1 ícone por pilar, repetido sempre.
+- **Capa-padrão de Reel:** mesma moldura, mesmo canto para o número da série, mesma posição do gancho.
+- **Grade por tema:** posts da semana seguem a cor do tema (azul = Sobre mim, verde = Inclusão, amarelo = Professores, roxo = Famílias).
+- **Referências para adaptar:** ilustração limpa de objetos (@inclusaonapratica), metáfora visual no slide 1 (@janainamassagardi), série fixa com símbolo (@karendenizoficial).
+
 ## Stories
 
 Quase diários, 3 a 7 quadros: bastidores, rotina, pergunta ao professor, enquete.
