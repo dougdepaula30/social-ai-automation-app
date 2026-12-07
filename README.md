@@ -20,10 +20,12 @@ social-ai-automation-app/
 │   ├── guia-de-conteudo.md      # formatos, ganchos, SEO, paleta e táticas dos concorrentes
 │   ├── paleta-da-inclusao.md    # cores, pilares e acessibilidade
 │   ├── prompts.md               # biblioteca de prompts (persona, ganchos, verificação cognitiva)
+│   ├── brandbook.md             # identidade visual em 6 pilares (tokens, tipografia, grid, feed)
 │   ├── narracao.md              # narração Podcast AI Studio (Roteirista, Artista, Narrador)
 │   └── gpt-social-media.md      # especificação do GPT personalizado
 ├── scripts/
 │   ├── gerar_legenda.py         # legenda + hashtags a partir de tema e palavra-chave
+│   ├── gerar_com_gemini.py      # ganchos, roteiro e legenda com o Gemini
 │   ├── planejar_semana.py       # grade semanal: 3 Reels + 1 carrossel (rotação de temas)
 │   └── validar_pacote.py        # valida o pacote semanal antes do agendamento
 ├── templates/
