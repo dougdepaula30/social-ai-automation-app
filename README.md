@@ -22,7 +22,8 @@ social-ai-automation-app/
 │   ├── prompts.md               # biblioteca de prompts (persona, ganchos, verificação cognitiva)
 │   ├── brandbook.md             # identidade visual em 6 pilares (tokens, tipografia, grid, feed)
 │   ├── metricas.md              # funil de atenção, benchmarks, linha de base, auditoria semanal
-│   └── automacao-dm.md          # funil CHECKLIST (envio manual), fluxos B e C futuros
+│   ├── automacao-dm.md          # funil CHECKLIST (envio manual), fluxos B e C futuros
+│   └── direcao-video.md         # direção de cinema para Reels (6 camadas, shot list, prompts)
 │   ├── narracao.md              # narração Podcast AI Studio (Roteirista, Artista, Narrador)
 │   └── gpt-social-media.md      # especificação do GPT personalizado
 ├── scripts/
@@ -31,7 +32,7 @@ social-ai-automation-app/
 │   ├── planejar_semana.py       # grade semanal: 3 Reels + 1 carrossel (rotação de temas)
 │   └── validar_pacote.py        # valida o pacote semanal antes do agendamento
 ├── templates/
-│   ├── reel.md                  # roteiro de Reel (gancho, desenvolvimento, CTA)
+│   ├── reel.md                  # roteiro de Reel v2 (shot list com câmera, som e prompts de vídeo)
 │   └── carrossel.md             # roteiro de carrossel (slide 1 = gancho)
 └── tests/
     ├── test_gerar_legenda.py    # testes automatizados do gerador de legenda
