@@ -25,8 +25,8 @@ Sistema de identidade visual do Instagram do Douglas Gonçalves de Paula, pedago
 
 ## Pilar 3: Sistema tipográfico & escala modular
 
-- **Família primária (headlines):** Montserrat Bold/ExtraBold (Google Fonts, gratuita) — proposta a confirmar pelo Douglas. Alternativa: Poppins Bold.
-- **Família secundária (corpo):** Inter Regular/Medium (Google Fonts, gratuita) — proposta a confirmar pelo Douglas. Alternativa: Montserrat Regular.
+- **Família primária (headlines):** Montserrat Bold/ExtraBold (Google Fonts, gratuita) — aprovada pelo Douglas em 06/12/2026. Alternativa: Poppins Bold.
+- **Família secundária (corpo):** Inter Regular/Medium (Google Fonts, gratuita) — aprovada pelo Douglas em 06/12/2026. Alternativa: Montserrat Regular.
 - **Regras:** no máximo 2 famílias por projeto; headline com tracking -2% a -4% e leading 0.95–1.1; corpo com leading 1.3–1.5; hierarquia 3:1 ou 4:1 entre título e corpo; blocos longos alinhados à esquerda.
 - **Escala (canvas 1080×1350px):** Hero Title 120–150px; Slide Title 72–90px; Subtitle 44–54px; Body Copy 34–40px; Micro-label/Tag 26–30px.
 
