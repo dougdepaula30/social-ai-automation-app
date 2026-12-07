@@ -21,6 +21,7 @@ social-ai-automation-app/
 │   ├── paleta-da-inclusao.md    # cores, pilares e acessibilidade
 │   ├── prompts.md               # biblioteca de prompts (persona, ganchos, verificação cognitiva)
 │   ├── brandbook.md             # identidade visual em 6 pilares (tokens, tipografia, grid, feed)
+│   └── metricas.md              # funil de atenção, benchmarks, linha de base, auditoria semanal
 │   ├── narracao.md              # narração Podcast AI Studio (Roteirista, Artista, Narrador)
 │   └── gpt-social-media.md      # especificação do GPT personalizado
 ├── scripts/
