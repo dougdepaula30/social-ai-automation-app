@@ -44,3 +44,23 @@ Antes de aprovar, responda:
 ## 7. Série fixa "Sinal da Semana"
 
 > Gere o episódio [N] da série "Sinal da Semana": 1 sinal de que uma criança precisa de apoio pedagógico, em formato lista, com gancho, 3 frases de desenvolvimento e CTA "Comenta CHECKLIST". Selo amarelo #E9A426 no canto superior direito da capa. O sinal não pode repetir os episódios anteriores: [LISTA].
+
+## 8. Copywriting de alta conversão (skill high-converting-copywriter)
+
+Aplicar a todo texto antes de entregar, além da verificação cognitiva:
+
+**Diagnóstico antes de escrever:**
+1. **Nível de consciência (Schwartz):** o professor está inconsciente do problema, consciente do problema, consciente da solução ou já conhece o Douglas? O gancho muda conforme o nível.
+2. **Mecanismo único:** o que torna esta ideia diferente de tudo que o professor já tentou? (Ex.: o checklist de 7 passos, a rotina previsível, o slide-mapa.)
+3. **Maior objeção:** qual é a dúvida silenciosa? ("Não tenho tempo", "Já tentei e não funcionou", "Não funciona para o meu caso".) A copy precisa responder a ela sem soar defensiva.
+
+**Regras de ouro:**
+- **Especificidade gera credibilidade:** troque adjetivo vazio por fato concreto. Ruim: "Aprenda a incluir melhor." Bom: "7 passos para incluir de verdade, com 1 exemplo de sala em cada passo."
+- **Regra do "E daí?" (benefício do benefício):** nunca venda só a característica. Não diga "checklist de 7 passos" — diga o que ele muda na segunda-feira do professor.
+- **Slippery slide:** a única função da primeira frase é fazer ler a segunda. Varie o tamanho das frases; frases curtas para impacto; sem advérbio desnecessário e sem voz passiva.
+- **Anti-clichês banidos:** proibido "no mercado competitivo de hoje", "desbloqueie seu verdadeiro potencial", "revolucionário", "segredo revelado" e promessas milagrosas. E proibido prometer resultado de aprendizagem, fala ou concentração.
+
+**Prompt de legenda com copy:**
+> Escreva a legenda do post "[TÍTULO]", palavra-chave [PALAVRA-CHAVE], para professores em nível [de consciência]. Comece espelhando a dor em 1 frase ("Você sente que..."), apresente o mecanismo único em 1 frase, feche com o benefício do benefício em 1 frase e o CTA único "Comenta CHECKLIST". Máximo 5 hashtags de nicho, localização Franca/SP.
+
+**Formatos guardados para o futuro:** landing page / página de vendas (para a apostila ou produto digital), anúncios em 3 ângulos para teste A/B (só quando o Douglas decidir acelerar com pago) e sequência de e-mails (assunto de até 45 caracteres, 1 ideia por e-mail, P.S. com a oferta).
