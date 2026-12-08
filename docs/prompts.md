@@ -64,3 +64,16 @@ Aplicar a todo texto antes de entregar, além da verificação cognitiva:
 > Escreva a legenda do post "[TÍTULO]", palavra-chave [PALAVRA-CHAVE], para professores em nível [de consciência]. Comece espelhando a dor em 1 frase ("Você sente que..."), apresente o mecanismo único em 1 frase, feche com o benefício do benefício em 1 frase e o CTA único "Comenta CHECKLIST". Máximo 5 hashtags de nicho, localização Franca/SP.
 
 **Formatos guardados para o futuro:** landing page / página de vendas (para a apostila ou produto digital), anúncios em 3 ângulos para teste A/B (só quando o Douglas decidir acelerar com pago) e sequência de e-mails (assunto de até 45 caracteres, 1 ideia por e-mail, P.S. com a oferta).
+
+## 9. Legenda e humanização (skills ig-caption e ig-human)
+
+Antes de entregar qualquer legenda ou roteiro, aplicar:
+
+**Legenda (ig-caption — ver `docs/ig-caption.md`):**
+1. Decidir **Job A ou Job B** e dizer qual: Job A, o Reel já fisgou nos 2 primeiros segundos e a legenda é o pedido + contexto + termos de busca; Job B, a legenda é o conteúdo (carrossel) e a primeira linha é o gancho.
+2. Desenhar a **janela visível de 125 caracteres** e lê-la como um estranho leria. Nunca saudação, hashtag ou emoji como primeiro caractere.
+3. **Um único pedido.** A palavra-chave precisa ser digitável em 1 palavra, sem espaços nem emoji, e dita também no vídeo ("Comenta CHECKLIST").
+4. Termos de busca valem mais que hashtags: a frase que o Douglas quer ser encontrado vai na legenda como frase que um humano digitária. Hashtags até 5, específicas, como rótulos de tema.
+5. Sem link na legenda. Texto alternativo em carrosséis e fotos.
+
+**Humanização (ig-human — ver `docs/ig-human.md`):** todo texto passa por 3 passes manuais antes de ir ao Douglas — (1) remover caracteres invisíveis (espaços de largura zero, hífens suaves) que sobrevivem ao copiar-colar; (2) tipografia: travessão vira vírgula, aspas curvas viram retas; (3) léxico de clichês de IA, trocado por palavra simples ou apagado. Depois, avaliar nos 5 checks (burstiness, especificidade, slop, fingerprint, voz) — PASS precisa de 70+ no geral e nenhum check abaixo de 55. **Pendência:** o léxico original é em inglês; o léxico pt-BR do Douglas ainda precisa ser montado.

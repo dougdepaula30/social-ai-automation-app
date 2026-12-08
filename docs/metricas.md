@@ -51,3 +51,14 @@ Nunca julgue o sucesso de um post apenas por curtidas. Prioridade sempre:
 2. **3 principais vazamentos:** citar os números exatos e explicar o porquê (comportamento do usuário + algoritmo).
 3. **Plano de ação de 7 dias:** 3 a 5 ações imediatas com a métrica esperada para validar a melhoria.
 4. **Repetir o formato vencedor:** o formato com melhor watch time, envios e salvamentos volta na semana seguinte.
+
+## Reforço das skills ig-viral e ig-audit (07/12/2026)
+
+Ver `docs/ig-viral.md` e `docs/ig-audit.md` para o método completo.
+
+- **Múltiplo do outlier:** views ÷ mediana de views da própria conta (para concorrentes: views ÷ mediana dos últimos 12 Reels da conta). Acima de 3x é sinal; abaixo de 1,5x é dia normal. Ordenar por múltiplo do outlier e por envios por alcance, **não por views**.
+- **Envios por alcance:** compartilhamentos ÷ alcance — o sinal isolado mais forte. Um Reel com 4.000 views e 90 envios venceu o de 60.000 views e 11.
+- **Retenção aos 3 s:** quem ainda estava aos 3 s ÷ quem começou — é a nota do gancho. O gráfico de retenção do melhor e do pior Reel recente vale mais que o resto combinado.
+- **A distinção que economiza meses:** Reel com views e sem seguidores não é Reel fracassado, é **problema de perfil**; Reel sem views é **problema de gancho**. Separar os dois antes de recomendar qualquer coisa. Se o alcance em não-seguidores é alto e os seguidores por alcance são baixos, parar de reescrever ganchos e ir para o `ig-profile`.
+- **Dia e hora por último:** só olhar se o resto não mostrar nada. Quase nunca é a causa.
+- **Honestidade de amostra:** com 30 posts dá para ver padrão; com 6 não dá — e dizer isso é melhor que inventar um.

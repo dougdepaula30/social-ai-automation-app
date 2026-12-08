@@ -31,10 +31,13 @@ Douglas é **apoio pedagógico para os colegas professores** (público principal
 - 15-30 segundos (ideal); 7-15 s para dica rápida com loop; 30-90 s só para tutorial.
 - Final que conecta com o começo, para facilitar o loop.
 - **1 Reel por semana em formato narração (Podcast AI Studio):** roteiro de 20-30 s com início, virada e fechamento, escrito para ser narrado por voz de IA.
+- **Ganchos (skill ig-reel — ver `docs/ig-reel.md`):** 3 ganchos por Reel, de fórmulas diferentes, com linha falada e linha na tela separadas (máx. 6 palavras na tela, no quadro 1). As 26 fórmulas estão transcritas no apêndice do `docs/ig-reel.md`. Avaliar cada gancho nos 5 checks (especificidade, stakes, address, frontload, dealbreaker) — abaixo de 50, não é gancho ainda. **Limite honesto:** o escore pega ganchos ruins, mas não escolhe vencedores (AUC 0,56) — confiar no gráfico de retenção depois.
+- **Mix semanal (skill ig-plan — ver `docs/ig-plan.md`):** variar os tipos dentro da grade de 3 Reels + 1 carrossel, nunca dois do mesmo tipo seguidos — Prova (algo que aconteceu, com número), Ensinar (1 coisa aplicável hoje), Opinião (uma posição que poderia perder seguidores), História (1 cena com custo, 1x por quinzena) e Oferta (1x por quinzena — sem produto à venda ainda; a "oferta" é o checklist gratuito e a página "Comece por aqui"). Cada slot traz tema, ângulo específico do que realmente aconteceu na semana, formato e o número da fórmula do gancho.
 
 ## Carrossel
 
 - 4:5, 6 a 10 slides, slide 1 como gancho (não título), 1 ideia por slide, último slide com UM único CTA.
+- **Reforço (skill ig-carousel — ver `docs/ig-carousel.md`):** o slide 2 é uma segunda capa (o Instagram pode reexibir o carrossel a partir de um slide posterior); o slide de recap é o que se printa e envia (o mapa em 1 página); o @ vai em todo slide, pequeno, no canto inferior; texto da capa bem dentro do meio, longe dos 120 px externos. **Artes no Canva**, na paleta da inclusão, fontes Montserrat Bold + Inter.
 
 ## SEO
 
@@ -67,6 +70,8 @@ Fundo azul-marinho `#0F2A44`, texto branco. Azul `#2E7DD1` (confiança), verde `
 ## Stories
 
 Quase diários, 3 a 7 quadros: bastidores, rotina, pergunta ao professor, enquete.
+
+**Reforço (skill ig-story — ver `docs/ig-story.md`):** sequência de 3 a 7 quadros com o pedido no quadro 4 (a conclusão cai a cada toque); enquete para volume, caixa de pergunta para colher as palavras exatas do público (viram gancho fórmula #16 e legenda), quiz para ensinar deixando errar; nunca repostar o próprio post no story sem comentário — se apontar para um post, dizer o que aconteceu nos comentários e por que vale voltar. O funil de DM começa no story: problema nomeado, enquete/caixa de pergunta para a pessoa dizer "sou eu", resposta para cada um que respondeu. Eles agem primeiro.
 
 ## Publicação
 

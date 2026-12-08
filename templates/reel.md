@@ -16,6 +16,8 @@ Preencher um por Reel. 1 ideia por Reel, 1 único CTA.
 2. Pergunta:
 3. Mito x verdade:
 
+**Fórmula do gancho (nº — ver `docs/ig-reel.md`):** <!-- nº da fórmula das 26 (ex.: #3 Nobody Tells You, #5 Time Collapse, #16 Verbatim Question) + por quê em 1 linha -->
+
 **Gancho escolhido:** <!-- nº + por quê em 1 linha -->
 
 ## Roteiro (15-30 s, texto na tela + ícones)

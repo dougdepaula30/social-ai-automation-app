@@ -45,3 +45,11 @@ Para quando houver um produto digital (ex.: apostila de autismo):
 1. CTA exato do post/legenda/Story.
 2. 3 variações de resposta pública no comentário.
 3. Mapa do fluxo de DM com textos exatos, botões (Quick Replies), etiquetas de CRM e regras de follow-up dentro da janela de 24h da Meta.
+
+## Reforço das skills ig-reply e ig-dm (07/12/2026)
+
+Ver `docs/ig-reply.md` e `docs/ig-dm.md` para o método completo.
+
+**Triagem dos comentários (ig-reply):** classificar todo comentário em 1 de 6 baldes, nessa ordem — KEYWORD (comentou a palavra: recebe o prometido), LEAD (descreve o problema: resposta real em público, depois uma porta), SUBSTANCE (acrescenta dado, discorda, estende: a resposta mais longa do fio), QUESTION (pergunta que muita gente tem: **vira Reel**, fórmula #16, não só resposta), SUPPORT (like + no máximo 3 a 8 palavras) e NOISE (nada, ou 1 linha e sair). Responder na primeira hora faz a maior parte do trabalho. Para crítica: conceder a parte verdadeira primeiro, depois segurar a linha; nunca apagar, nunca responder 2 vezes no mesmo fio. Para hater: nada — esconder se for abusivo.
+
+**Entrega da palavra-chave (ig-dm):** `{nome}, aqui está: {o material ou o link}. {1 linha de como usar.} {1 pergunta que se responde em 4 palavras.}` — enviar o material **primeiro, na mensagem 1, sem portão**. Follow-up do CHECKLIST continua em **20–23h** (regra deste arquivo); os follow-ups de +4/+10 dias do ig-dm valem só para abordagem morna e collab (futuro). Pitch de collab em 4 linhas (o que você viu, a ideia, o que ela ganha, o que você precisa) — só quando o Douglas decidir prospectar.
