@@ -13,7 +13,7 @@
 - **O que esta skill acrescenta ao projeto:** o slide 2 como segunda capa (não pode ser preparação — o Instagram pode mostrar o carrossel de novo a partir de um slide posterior para quem não engajou da primeira vez); o slide de recap como o slide que as pessoas printam e enviam (o "mapa em 1 página" das semanas 07/12 e 14/12 já é esse slide — manter); o @ do perfil em todo slide, pequeno, no canto inferior (prints viajam sem o autor); e a regra de manter o texto da capa bem dentro do meio, longe dos 120 px externos de cada lado, porque o corte da grade muda.
 - **Estrutura já usada no projeto:** 8 slides, 4:5 (1080x1350), slide 1 gancho, 1 ideia por slide, slide 7 mapa salvável, slide 8 CTA único. A legenda do carrossel é Job B do `/ig-caption` (a primeira linha é o gancho, porque a capa já gastou as 6 palavras).
 - **Slide não é parágrafo:** no máximo 25 palavras de apoio por slide; manchete de 3 a 7 palavras. Se um slide precisa de parágrafo, são dois slides.
-- Integrada ao repositório em `docs/ig-carousel.md` e ao template `templates/carrossel.md`.
+- Integrada ao repositório em `docs/ig-carousel.md`; o reforço desta skill foi aplicado ao template `templates/carrossel.md` (seção "Regras do ig-carousel", 07/12/2026).
 
 ---
 
@@ -74,17 +74,17 @@ The slide-by-slide copy first, as a numbered list the user can read in ten secon
 Run both through `/ig-human`. Build the files only after the user approves the copy.
 
 ```
-CAROUSEL  ·  8 slides
-1  COVER   THE $18,000 CLAUSE
-           One line I now put in every contract.
-2  STAKE   I approved the work. They asked for the money back nine days later.
-3          WHAT IT SAYS
-           Payment on delivery, not on approval.
-...
-7  RECAP   All four lines, in order.
-8  CTA     Comment CONTRACT and I will send the full clause.
+CARROSSEL · 8 slides — "3 erros ao adaptar uma atividade" (semana 07/12, carrossel real do Douglas)
+1  COVER   "Você adapta a atividade ou só facilita demais?"
+2  STAKE   "Adaptar não é deixar mais fácil. É mudar o como sem tirar o desafio."
+3  ERRO 1  "Tirar o conteúdo em vez de mudar o caminho" → "Mantenha o objetivo, mude a forma de chegar lá."
+4  ERRO 2  "Dar a mesma adaptação para todas as crianças" → "Adaptação é individual."
+5  ERRO 3  "Adaptar só na hora da prova" → "A adaptação começa no planejamento da aula."
+6  EXEMPLO "Mesma atividade de matemática: material concreto, desenho ou cálculo mental. O objetivo é o mesmo."
+7  RECAP   "Mapa da adaptação em 1 página" (slide salvável — o que se printa e envia)
+8  CTA     "Salva este mapa e comenta CHECKLIST"
 
-Caption: Job B, hook in line 1, one ask, 3 tags.
+Caption: Job B, primeira linha "adaptação curricular", 4 hashtags, Franca/SP.
 ```
 
 Nothing is uploaded. The user posts it.

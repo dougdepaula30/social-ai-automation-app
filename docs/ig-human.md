@@ -11,7 +11,38 @@
 
 - **Esta skill é o motivo de o resto do pacote ser usável:** todo roteiro, legenda, comentário, resposta e DM passa por ela antes de ser mostrado ao Douglas. É o passo 5 do loop do `/ig-reel`, o passo 3 do loop do `/ig-caption`, e o fechamento do `/ig-comment`, `/ig-reply` e `/ig-dm`.
 - **Sem os scripts, o método é manual em 3 passes:** (1) caracteres invisíveis — procurar e remover espaços de largura zero, hífens suaves, marcas de ordem de byte e espaços não separáveis que sobrevivem ao copiar-colar (o teclado não produz esses caracteres; se estão no texto, o texto foi gerado e colado); (2) tipografia — travessão vira vírgula, aspas curvas viram retas, reticências viram três pontos, e limpar a pontuação órfã que sobrar; (3) léxico de clichês — trocar palavras de estoque por palavras simples ou apagar.
-- **O léxico original é em inglês e NÃO se aplica direto ao português** ("delve, leverage, robust, seamless, crucial, testament to", "in today's fast-paced world"). O método transfere; o léxico precisa ser o dele, em português. **Pendência registrada:** montar o léxico pt-BR do Douglas (frases de IA em português que ele nunca diria — ex.: "no mundo acelerado de hoje", "desbloqueie seu potencial", "revolucionário", "segredo revelado", "mergulhe", "é importante ressaltar") — sem isso, o passo 3 fica só no feeling. O bloco específico de Instagram do léxico original ("stop scrolling", "in today's video", "follow for more", "tag someone who needs this", "the algorithm loves", "run don't walk") também precisa da versão pt-BR ("para de rolar", "no vídeo de hoje", "segue para mais", "marca alguém que precisa", "o algoritmo ama").
+- **O léxico original é em inglês e NÃO se aplica direto ao português** ("delve, leverage, robust, seamless, crucial, testament to", "in today's fast-paced world"). O método transfere; o léxico precisa ser o dele, em português. **Pendência resolvida em 07/12/2026:** o léxico pt-BR do Douglas está na seção "Léxico pt-BR do Douglas" abaixo — sem ele, o passo 3 ficava só no feeling.
+
+### Léxico pt-BR do Douglas
+
+Montado em 07/12/2026. O léxico original em inglês continua abaixo, como referência — o que vale para escrever em português é esta lista. Regra: ao encontrar uma destas frases num rascunho, trocar por uma palavra direta ou apagar. Nenhuma destas frases é fala do Douglas — é o que ele **nunca** diria.
+
+**Clichês genéricos de IA/marketing (apagar ou trocar por palavra direta):**
+- "no mundo acelerado de hoje" → apagar
+- "em um mundo em constante mudança" → apagar
+- "desbloqueie seu potencial" → apagar
+- "transforme sua vida" → apagar
+- "a chave para o sucesso" → apagar
+- "o passo a passo definitivo" → "o passo a passo"
+- "segredo revelado" → apagar (ou dizer o fato direto)
+- "a verdade que ninguém te conta" → apagar (ou dizer a verdade direto)
+- "você precisa conhecer" → apagar
+- "não perca tempo" → apagar
+- "nunca mais" → apagar (ou dizer o que muda, de fato)
+- "revolucionário" → dizer o que mudou, de fato
+- "mergulhe" → "veja" / apagar
+- "é importante ressaltar" → apagar
+- "game changer" → apagar (ou "o que mudou")
+
+**Bloco de Instagram (pt-BR) — isca reflexa, não usar:**
+- "para de rolar" → apagar
+- "no vídeo de hoje" → apagar
+- "segue para mais" → apagar (o CTA do Douglas é "Comenta CHECKLIST", não seguir)
+- "marca alguém que precisa" → apagar
+- "o algoritmo ama" → apagar
+- "corre que acaba" → apagar
+
+**Substituição simples, sempre:** trocar por uma palavra direta ("veja", "anote", "faça") ou apagar a frase. Se apagar muda o sentido, a frase era enchimento — reescrever a linha com o fato concreto (número, nome, passo) em vez de outra frase de efeito.
 - **O que é sinalizado, não corrigido automaticamente:** "não é só X, é Y" / "não apenas X, mas também Y"; tríades em regra de três; linhas de pergunta retórica de uma palavra ("O resultado?"); o preâmbulo do vídeo ("neste vídeo vou te mostrar"); listas com emoji como marcador; três ou mais palavras gritadas em seguida; muros de hashtags; isca reflexa ("segue para mais", "marca alguém", "dá dois toques se..."). Isso é trabalho de reescrita à mão — reescrever cada linha sinalizada mantendo o sentido e rodar o painel de novo.
 - **O painel de 5 checks (0–100, quanto maior, mais humano):** BURSTINESS (variação no tamanho das frases — frases todas do mesmo tamanho denunciam máquina); SPECIFICITY (números, nomes e marcadores concretos por 100 palavras); SLOP DENSITY (ocorrências do léxico por 100 palavras); FINGERPRINT (caracteres invisíveis, travessões e aspas curvas por 1 mil caracteres); VOICE (contrações, pessoa, sinais estruturais). O veredito pesa a média em 60% e o **pior check** em 40%, porque um sinal basta. PASS precisa de 70+ no geral e nenhum check abaixo de 55. Mostrar ao usuário o texto limpo e a nota — nunca só a nota.
 - **Honestidade do autor, mantida aqui:** são 5 heurísticas locais modeladas nos sinais que os detectores públicos usam. Rodam na máquina do usuário, nada é enviado. **Não são** GPTZero, Originality, Copyleaks, Winston ou Turnitin, não chamam essas APIs e não podem prometer esses veredictos. Corrigir o que elas medem tende a mover esses números, porque medem as mesmas coisas de base. É só essa a afirmação. Nunca dizer ao usuário que o texto dele é "indetectável".
@@ -33,7 +64,7 @@ python3 detect.py before.txt after.txt         # prove the delta
 
 Both read `slop.json`: 154 stock words and phrases with plain-English replacements, 18 invisible character classes, 11 typographic substitutions and 16 structural tells. The last block of each list is Instagram-specific, the vocabulary that only shows up in captions and voiceovers. It is meant to be edited. If the user has a word they always use that the lexicon strips, take it out of the file.
 
-> **Nota (Douglas):** o `slop.json` não foi copiado; o léxico original é em inglês — ver a pendência do léxico pt-BR na Nota de aplicação acima.
+> **Nota (Douglas):** o `slop.json` não foi copiado; o léxico original é em inglês e fica como referência — o léxico pt-BR está na Nota de aplicação acima.
 
 ## Why this matters more on Instagram than it looks
 

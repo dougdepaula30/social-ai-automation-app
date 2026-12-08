@@ -32,3 +32,11 @@ Preencher um por carrossel. 4:5, 6 a 10 slides, 1 ideia por slide.
 ## Publicação
 - Dia/hora:
 - Localização: Franca/SP
+
+## Regras do ig-carousel (ver docs/ig-carousel.md — 07/12/2026)
+
+- **Slide 2 (Contexto/dor) é uma segunda capa:** não pode ser preparação — o Instagram pode mostrar o carrossel de novo a partir de um slide posterior para quem não engajou da primeira vez. O slide 2 tem que se sustentar sozinho.
+- **Slide 7 (Resumo) é o recap salvável:** o "mapa em 1 página" — o slide que se printa e envia. Tem que ser legível sem contexto.
+- **@prof.douglas_oficial em todo slide**, pequeno, no canto inferior — prints viajam sem o autor.
+- **Texto da capa bem dentro do meio**, longe dos 120 px externos de cada lado — o corte da grade muda.
+- **Artes no Canva**, na paleta da inclusão, fontes Montserrat Bold + Inter.
