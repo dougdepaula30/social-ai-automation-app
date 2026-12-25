@@ -29,7 +29,7 @@ Shot list — 1 ação e 1 movimento de câmera por plano, cortes a cada 2,5–4
 | 03 — Virada | 8-14 s | | | | |
 | 04 — Exemplo | 14-20 s | | | | |
 | 05 — Porquê | 20-23 s | | | Pull-back reveal | |
-| 06 — CTA | 23-25 s | Comenta CHECKLIST | | Static | |
+| 06 — CTA | 23-25 s | Comenta INCLUSÃO que eu te envio os 7 passos da inclusão na prática no direct | | Static | |
 
 ## Prompts de vídeo (inglês técnico, 1 por shot)
 <!-- Fórmula de 6 camadas + bloco de identidade fixa de docs/direcao-video.md; negative prompt em cada shot -->
