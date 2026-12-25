@@ -1,0 +1,3 @@
+# Sem dependências externas: os scripts usam apenas a biblioteca padrão do Python 3.10+
+# (argparse, datetime, json, re, subprocess, sys, textwrap).
+# Opcional, só para rodar os testes com pytest: pytest
