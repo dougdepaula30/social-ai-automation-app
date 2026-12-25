@@ -16,8 +16,8 @@ POST_OK = {
     "palavra_chave": "autismo na escola",
     "legenda": (
         "autismo na escola\n"
-        "Rotina previsível muda o dia da criança. Comenta CHECKLIST "
-        "que eu te envio o checklist de 7 passos no direct.\n"
+        "Rotina previsível muda o dia da criança. Comenta INCLUSÃO "
+        "que eu te envio os 7 passos da inclusão na prática no direct.\n"
         "Franca/SP\n#inclusaoescolar #autismo #apoioescolar"
     ),
     "alt_text": "Texto branco sobre fundo azul-marinho: rotina previsível.",
@@ -39,7 +39,7 @@ def test_mais_de_5_hashtags():
 
 
 def test_sem_cta():
-    post = dict(POST_OK, legenda=POST_OK["legenda"].replace("Comenta CHECKLIST ", ""))
+    post = dict(POST_OK, legenda=POST_OK["legenda"].replace("Comenta INCLUSÃO ", ""))
     assert any("CTA" in e for e in validar_post(post))
 
 
