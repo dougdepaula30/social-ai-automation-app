@@ -4,7 +4,7 @@ Verifica, para cada post do pacote, as regras fixas do projeto:
 - legenda com no máximo 2200 caracteres
 - palavra-chave na primeira linha da legenda
 - no máximo 5 hashtags
-- 1 único CTA ("Comenta CHECKLIST")
+- 1 único CTA ("Comenta INCLUSÃO que eu te envio os 7 passos da inclusão na prática no direct")
 - texto alternativo sugerido presente
 - localização Franca/SP presente
 
@@ -23,7 +23,7 @@ import sys
 
 MAX_LEGENDA = 2200
 MAX_HASHTAGS = 5
-CTA = "Comenta CHECKLIST"
+CTA = "Comenta INCLUSÃO que eu te envio os 7 passos da inclusão na prática no direct"
 LOCAL = "Franca/SP"
 
 
