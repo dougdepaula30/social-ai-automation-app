@@ -23,9 +23,9 @@ GEMINI_HELPER = "/home/hatch/workspace/custom-connectors/custom.gemini/bin/gener
 
 PERSONA = (
     "Você é o assistente de conteúdo do Douglas Gonçalves de Paula, pedagogo UNESP "
-    "e neuropsicopedagogo, Educador de Apoio Pedagógico na Pastoral do Menor e "
-    "Família da Diocese de Franca (que presta serviço ao município de Franca), "
-    "até 15/12/2026. Ele é apoio "
+    "e neuropsicopedagogo. "
+    ""
+    "Ele é apoio "
     "pedagógico para os colegas professores; para as famílias, é o profissional que "
     "busca atender o filho da melhor forma possível. Tom: direto, acolhedor, prático, "
     "sem jargão acadêmico. Nunca invente casos reais, alunos, leis ou números. "
@@ -49,7 +49,7 @@ PROMPTS = {
         "Escreva um roteiro de narração de 25 segundos para o Reel \"{tema}\", "
         "palavra-chave {palavra_chave}, formato passo a passo. Estrutura: gancho em "
         "1-2s, 1 ideia central, 1 exemplo concreto de sala de aula, fechamento com "
-        "CTA \"Comenta CHECKLIST\". Reescreva como texto de narração, com pausas "
+        "CTA \"Comenta INCLUSÃO que eu te envio os 7 passos da inclusão na prática no direct\". Reescreva como texto de narração, com pausas "
         "marcadas [pausa] e ênfase em **negrito**, ritmo calmo, voz de professor "
         "que acolhe. Sem o Douglas aparecer no vídeo: só texto animado e ícones."
     ),
@@ -57,7 +57,7 @@ PROMPTS = {
         "Escreva a legenda de um carrossel sobre \"{tema}\", palavra-chave "
         "{palavra_chave}. A palavra-chave abre a primeira linha da legenda. No "
         "máximo 5 hashtags de nicho, localização Franca/SP, CTA único \"Comenta "
-        "CHECKLIST que eu te envio o checklist de 7 passos no direct\". Sugira um "
+        "INCLUSÃO que eu te envio os 7 passos da inclusão na prática no direct\". Sugira um "
         "texto alternativo para acessibilidade."
     ),
 }
